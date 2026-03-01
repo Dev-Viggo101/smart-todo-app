@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Applicationt</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page" data-page="calender">
+
+        <div class="top-nav">
+            <span class="nav-icon" data-target="home">🏠</span>
+            <span class="nav-icon" data-target="calender">📅</span>
+        </div>
+
+        <h1>Calendar <span id="currentDate"></span></h1>
+
+        <div id="calendarContainer" class="calendarContainer">
+            <div id="dateScroller" class="dateScroller">
+                 <div id="dateTrack" class="dateTrack"></div>
+             </div>
+            <div id="dayViewContainer"></div>
+        </div>
+
+        <button id="fab">+</button>
+
+        <div id="modalBackdrop"></div>
+
+        <div id="bottomSheet">
+            <div class="sheetHandle"></div>
+            <div class="sheetContent">
+                <h2>Add A Task:</h2>
+
+                <input id="task" placeholder="New Task...">
+
+                <label>Time:</label>
+                <input type="time" id="taskTime">
+
+                <label>Duration (minutes):</label>
+                <input type="number" id="durationInput" min="1" value="60">
+
+                <label>Category</label>
+                <select name="category" id="category">
+                    <option value="Health">Health</option>
+                    <option value="Work">Work</option>
+                    <option value="Mental Health">Mental Health</option>
+                    <option value="Others">Others</option>
+                </select>
+
+                <button id="addTaskBtn">Add</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script type="module" src="JavaScript/calendar.js"></script>
+    
+</body>
+</html>
